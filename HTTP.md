@@ -65,3 +65,24 @@ Set-Cookie: sid=65973b01-ae0c-402e-a10f-40d8c63bf7d1; Expires=2024-01-25T07:59:0
 |3xx|요청을 위해 추가 작업 조치가 필요함|
 |4xx|클라이언트 오류로 요청의 문법이 잘못되어 처리할 수 없음|
 |5xx|서버 오류로 요청에 대한 충족을 실패|
+
+## REST, REST API, RESTful
+
+1. REST
++ 정의 : 클라이언트와 서버 사이의 통신 방법으로 웹의 잠정을 최대한 활용하는 아키텍처로 자원의 상태와 자원의 표현에 의한 전달
++ 구체적인 개념 : HTTP URL를 통해 자원을 명시하고 HTTP Method를 통해 해당 자원에 대한 CRUD 기능을 적용함<br>
+
+|METHOD|설명|CRUD|
+|---|--------|-----------|
+|GET|자원을 받아오기만 함|Read|
+|POST|새로운 자원을 추가|Create|
+|PUT|존재하는 자원을 변경|Update|
+|DELETE|자원을 삭제|Delete|
+|PATCH|한 자원의 데이터를 부분적으로 변경|Update|
+
+2. REST API
+ +  REST 기반으로 서비스 API를 구현한 것
+ +  설계 기본 규칙도 존재
+
+3. RESTful
+ + REST라는 아키텍쳐를 구현하는 웹 서비슬 나타내기 위해 사용 => REST API를 제공하는 웹사이트는 'RESTful'

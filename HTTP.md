@@ -1,10 +1,10 @@
 # HTTP 정리<br>
 + 정의 : 애플리케이션 계츨 프로토콜이며 웹 브라우저와 웹 서버의 간의 데이터를 주고 받기 위한 프로토콜
 + 특징
-  + 1. Stateless
-  + 2. connectionless
-  + 3. Self-descriptive
-  + 4. Uniformed
+  + Stateless - 세션과 쿠키를 이용하여 사용자와 서버 간의 상태 정보를 유지
+  + Connectionless
+  + Self-descriptive
+  + Uniformed
 
 ## Request Header
 
@@ -48,6 +48,12 @@ Content-Length: 1234
 Date: Wed, 19 Jan 2024 12:00:00 GMT
 Server: Apache/2.4.38 (Unix)
 Cache-Control: max-age=3600, public
+~~~
+
+~~~
+HTTP/1.1 302 Found
+Location: /index.html
+Set-Cookie: sid=65973b01-ae0c-402e-a10f-40d8c63bf7d1; Expires=2024-01-25T07:59:08.000Z; Path=/
 ~~~
 
 ## HTTP 상태 코드
